@@ -102,6 +102,8 @@ SPEC.md          every rule, its parameters and its source, fixed before testing
 results/         results.csv, RESULTS.md and the charts
 ```
 
+Sister project: [Day Trade 1000](https://github.com/Essa-Shakeel/daytrade-1000), 1000 intraday rules tested the same way.
+
 ## Disclaimer
 
 This is research and education, not investment advice. Backtests are simulations: they are not live trading results and they do not predict future returns. Check everything yourself before you risk money.
