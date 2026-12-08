@@ -102,7 +102,7 @@ SPEC.md          every rule, its parameters and its source, fixed before testing
 results/         results.csv, RESULTS.md and the charts
 ```
 
-Sister projects: [Strategy Finale](https://github.com/Essa-Shakeel/strategy-finale) (one rule picked from all of them and tested on 2024-2026), [Swing 10000](https://github.com/Essa-Shakeel/swing-10000), [Day Trade 1000](https://github.com/Essa-Shakeel/daytrade-1000), 1000 intraday rules tested the same way.
+Sister projects: [Swing 10000](https://github.com/Essa-Shakeel/swing-10000), [Day Trade 1000](https://github.com/Essa-Shakeel/daytrade-1000), 1000 intraday rules tested the same way.
 
 ## Disclaimer
 
